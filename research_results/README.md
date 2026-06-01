@@ -1,69 +1,41 @@
-# CVE-2025-21082 Dokümantasyonu
+# 📋 Araştırma Sonuçları
 
-Bu dizin, HyperOS AVCodec Use-After-Free zafiyet analizi için kapsamlı dokümantasyon içermektedir.
+Bu dizin, **CVE-2025-21082: HyperOS AVCodec Use-After-Free** ödevi kapsamında hazırlanan araştırma sonuçlarını, soru-cevap çalışmalarını ve analiz notlarını içermektedir.
 
-## Dokümantasyon Yapısı
+## 📑 Dokümanlar
 
-### 📊 [Zafiyet Analizi](zafiyet-analizi.md)
-CVE-2025-21082'nin detaylı teknik analizi:
-- Zafiyet mekanikleri ve kök neden analizi
-- CVSS v3.1 skorlama detayı
-- Saldırı senaryoları ve kavram kanıtı gösterimleri
-- AOSP MediaCodec implementasyonu ile karşılaştırma
-- Tespit yöntemleri ve zaman çizelgesi
+| Dosya | Açıklama |
+| :--- | :--- |
+| 💬 **[Cevaplarım.md](Cevaplarım.md)** | Hocanın sorduğu 10 ileri düzey teknik sorunun kapsamlı cevapları. |
+| ❓ **[SORULAR.md](SORULAR.md)** | Ödev soruları. |
+| 🗒️ **[yorum.md](yorum.md)** | Kişisel analiz, değerlendirme ve yorum. |
+| 📝 **[simple.md](simple.md)** | UAF zafiyetinin 50 adımda sadeleştirilmiş açıklaması. |
+| 🌐 **[infographic.html](infographic.html)** | Görsel zafiyet rehberi — tarayıcıda açın. |
 
-### 🏗️ [Mimari Genel Bakış](mimari-analiz.md)  
-Sistem mimarisi analizi:
-- HyperOS AVCodec framework bileşenleri
-- AI Enhancement Layer entegrasyonu
-- Bellek yönetimi ve thread senkronizasyonu
-- Saldırı yüzeyi analizi ve güvenlik sınırları
-- Veri akış diyagramları ve zafiyet noktaları
+## 🔍 Kapsanan Konular
 
-### 🛡️ [Çözüm Stratejileri](cozum-onerileri.md)
-Kapsamlı azaltma yaklaşımları:
-- Acil yamalar ve hotfix'ler
-- Uzun vadeli mimari iyileştirmeler
-- Sistem seviyesi güvenlik geliştirmeleri
-- Dağıtım stratejileri ve doğrulama yöntemleri
-- Runtime izleme ve tespit sistemleri
+`Cevaplarım.md` dosyasında aşağıdaki ileri düzey sorular yanıtlanmaktadır:
 
-## Hızlı Navigasyon
+| # | Konu |
+| :--- | :--- |
+| 1 | AVCodec'in görevi ve medya framework'lerinin neden hedef olduğu |
+| 2 | Asenkron mekanizmalarda race condition ve UAF ilişkisi |
+| 3 | Dangling pointer ve heap bellek mimarisi |
+| 4 | UAF'nin RCE'ye dönüşme mekanizması (Heap Grooming, vtable hijacking) |
+| 5 | Saldırı vektörleri (MMS, mesajlaşma uygulamaları, Drive-by-Download) |
+| 6 | VPN/Firewall/E2EE'nin neden yetersiz kaldığı |
+| 7 | ASLR ve DEP'in UAF karşısındaki sınırları (ROP/JOP zincirleri) |
+| 8 | ARM64 MTE teknolojisinin UAF'yi donanım seviyesinde engelleme mekanizması |
+| 9 | Adli bilişim ayak izleri (tombstone, ASan logları) |
+| 10 | CVSS 8.1 skorunun gerekçesi |
 
-| Konu | Doküman | Anahtar Bölümler |
-|------|---------|------------------|
-| **Zafiyet Detayları** | [zafiyet-analizi.md](zafiyet-analizi.md) | Teknik Açıklama, Etki Değerlendirmesi |
-| **Sistem Mimarisi** | [mimari-analiz.md](mimari-analiz.md) | Bileşen Mimarisi, Zafiyet Noktaları |
-| **Güvenlik Düzeltmeleri** | [cozum-onerileri.md](cozum-onerileri.md) | Acil Yamalar, Uzun Vadeli İyileştirmeler |
+## 🔗 İlgili Bağlantılar
 
-## Başlangıç
+- **Teknik Dokümantasyon** → [`../docs/`](../docs/)
+- **Rust PoC** → [`../poc_rust/src/main.rs`](../poc_rust/src/main.rs)
+- **İnteraktif Simülasyon** → [`../simulation.html`](../simulation.html)
+- **Ana README** → [`../README.md`](../README.md)
 
-1. **Zafiyeti Anlamak**: Teknik detaylar için [zafiyet-analizi.md](zafiyet-analizi.md) ile başlayın
-2. **Sistem Bağlamı**: Mimari anlayış için [mimari-analiz.md](mimari-analiz.md)'yi inceleyin  
-3. **Düzeltmeleri Uygulamak**: Çözüm stratejileri için [cozum-onerileri.md](cozum-onerileri.md)'yi takip edin
+---
 
-## Rust PoC Kullanımı
-
-Rust kavram kanıtı zafiyet mekanizmasını gösterir:
-
-```bash
-cd ../poc_rust
-cargo build --release
-
-# Zafiyetli senaryoyu göster
-./target/release/cve_2025_21082_uaf_poc --mode vulnerable --verbose
-
-# Yamalı davranışı göster
-./target/release/cve_2025_21082_uaf_poc --mode patched --verbose
-```
-
-## İnteraktif Simülasyon
-
-UAF race condition ve heap geri kazanım sürecinin interaktif görselleştirmesi için `../simulation.html` dosyasını web tarayıcısında açın.
-
-## Referanslar
-
-- [CWE-416: Use After Free](https://cwe.mitre.org/data/definitions/416.html)
-- [OWASP Bellek Bozulması](https://owasp.org/www-community/vulnerabilities/Buffer_Overflow)
-- [Android Güvenlik Bülteni](https://source.android.com/security/bulletin)
-- [Xiaomi Güvenlik Merkezi](https://trust.mi.com/misrc)
+*CVE-2025-21082 — Eğitim amaçlı hazırlanmıştır*
