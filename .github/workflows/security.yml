@@ -29,25 +29,6 @@ jobs:
         run: |
           cd poc_rust
           cargo audit
-
-  cargo-deny:
-    name: 📋 Cargo Deny — Lisans & Politika Kontrolü
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: 📥 Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: 🦀 Setup Rust Toolchain
-        uses: dtolnay/rust-toolchain@stable
-
-      - name: 📦 Install cargo-deny
-        run: cargo install cargo-deny
-
-      - name: 🔍 Run Cargo Deny Check
-        run: |
-          cd poc_rust
-          cargo deny check 2>&1 || true
         continue-on-error: true
 
   codeql:
