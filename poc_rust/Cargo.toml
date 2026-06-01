@@ -2,7 +2,7 @@
 name = "cve_2025_21082_uaf_poc"
 version = "0.1.0"
 edition = "2021"
-authors = ["CyberSecurity Student"]
+authors = ["Mevlit Kaan Öztürk"]
 description = "CVE-2025-21082 UAF simülasyonu"
 
 [dependencies]
