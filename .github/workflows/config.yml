@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: 🔒 Güvenlik Açığı Bildirimi
-    url: https://github.com/kkaanozturk/HyperOS-Directory-Traversal-Analysis/security/advisories/new
-    about: Lütfen güvenlik açıklarını buradan bildirin, herkese açık issue açmayın.
-  - name: 💬 Genel Soru
-    url: https://github.com/kkaanozturk/HyperOS-Directory-Traversal-Analysis/discussions
-    about: Genel sorular ve tartışmalar için GitHub Discussions kullanın.
