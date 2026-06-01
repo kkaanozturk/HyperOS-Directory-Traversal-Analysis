@@ -9,6 +9,8 @@
 [![Rust](https://img.shields.io/badge/Rust-1.70%2B-CE422B?style=for-the-badge&logo=rust&logoColor=white)](https://rust-lang.org)
 [![CVE](https://img.shields.io/badge/CVE-2025--21082-red?style=for-the-badge&logo=security&logoColor=white)](https://cve.mitre.org)
 [![CVSS](https://img.shields.io/badge/CVSS-8.1%20High-orange?style=for-the-badge)](https://nvd.nist.gov)
+![Rust CI](https://github.com/kkaanozturk/HyperOS-Directory-Traversal-Analysis/actions/workflows/rust.yml/badge.svg)
+![Security Scan](https://github.com/kkaanozturk/HyperOS-Directory-Traversal-Analysis/actions/workflows/security.yml/badge.svg)
 
 **Xiaomi HyperOS AVCodec Medya Framework'ündeki Use-After-Free Zafiyetinin Kapsamlı Analizi ve Rust ile Simülasyonu**
 
