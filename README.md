@@ -75,8 +75,7 @@ HyperOS-Directory-Traversal-Analysis/
 ├── 📁 poc_rust/                    # Rust UAF simülasyonu (Ana PoC)
 │   ├── 📁 src/
 │   │   └── 📄 main.rs              # Unsafe Rust ile UAF simülasyon mantığı
-│   ├── 📄 Cargo.toml
-│   └── 📄 Cargo.lock
+│   └── 📄 Cargo.toml
 │
 ├── 🌐 simulation.html              # İnteraktif web simülasyon paneli (5 sahne)
 ├── 📄 README.md                    # Bu dosya
