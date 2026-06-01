@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/isu-logo.png" alt="İstinye Üniversitesi" width="320"/>
+<img src="assets/isu-logo.png" alt="İstinye Üniversitesi" width="800"/>
 
 # 🔬 CVE-2025-21082: HyperOS AVCodec Use-After-Free
 
