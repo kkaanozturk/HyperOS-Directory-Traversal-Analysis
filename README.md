@@ -330,7 +330,7 @@ Bu proje **MIT Lisansı** ile lisanslanmıştır. Detaylar için [LICENSE](LICEN
 
 <div align="center">
 
-*Siber güvenlik araştırması — Eğitim amaçlı hazırlanmıştır*
+*Eğitim amaçlı hazırlanmıştır*
 
 ---
 
