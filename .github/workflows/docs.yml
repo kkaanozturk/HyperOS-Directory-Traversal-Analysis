@@ -20,7 +20,7 @@ jobs:
 
     steps:
       - name: 📥 Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: 📐 Markdown Lint
         uses: DavidAnson/markdownlint-cli2-action@v23
@@ -36,7 +36,7 @@ jobs:
 
     steps:
       - name: 📥 Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: 🔗 Check Markdown Links
         uses: gaurav-nelson/github-action-markdown-link-check@v1
