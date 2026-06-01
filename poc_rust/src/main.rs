@@ -1,3 +1,5 @@
+#![allow(clippy::needless_raw_pointer_derivation)]
+
 use clap::{Arg, Command};
 use colored::*;
 use rand::Rng;
@@ -22,7 +24,7 @@ impl CodecContext {
     fn new() -> Self {
         let buffer = vec![0u8; 1024];
         let buffer_ptr = Box::into_raw(buffer.into_boxed_slice()) as *mut u8;
-        
+
         CodecContext {
             buffer_ptr,
             frame_counter: 0,
@@ -37,7 +39,7 @@ impl CodecContext {
             println!("{} UAF detected! Magic number corrupted: 0x{:08X}", "🚨".bright_red(), self.magic);
             return false;
         }
-        
+
         self.frame_counter += 1;
         self.state = rand::thread_rng().gen();
         true
@@ -92,13 +94,13 @@ fn main() {
 
 fn vulnerable_scenario(verbose: bool) {
     println!("{} Running vulnerable scenario...", "⚠️".bright_yellow());
-    
+
     unsafe {
         // Allocate codec context on heap
         let codec = Arc::new(Mutex::new(CodecContext::new()));
         
         if verbose {
-            println!("CodecContext allocated in Arc<Mutex<T>>");
+            println!("CodecContext allocated in Arc<Mutex<T>>.");
         }
 
         // Clone Arc for worker thread
