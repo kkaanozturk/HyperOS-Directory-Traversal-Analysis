@@ -50,14 +50,16 @@ HyperOS-Directory-Traversal-Analysis/
 ├── 📁 assets/                      # Görsel analiz dokümanları
 │   └── 🌐 infographic.html         # Görsel zafiyet şeması
 │
-├── 📁 docs/                        # Teknik raporlar ve süreç takibi
-│   ├── 📄 zafiyet-analizi.md       # Zafiyet analizi ve CVSS skorlaması
-│   ├── 📄 mimari-analiz.md         # HyperOS AVCodec mimari şeması
-│   ├── 📄 cozum-onerileri.md       # Çözüm önerileri ve C++ yamaları
+├── 📁 docs/                        # Süreç takibi ve çalışma notları
 │   ├── 📄 plan.md                  # Proje zaman çizelgesi (Süreç Notu)
 │   ├── 📄 SORULAR.md               # Süreç notları ve teknik sorular
 │   ├── 📄 simple.md                # Taslak çalışma notları
 │   └── 📄 README.md                # Dokümantasyon rehber indeksi
+│
+├── 📁 research_results/            # Derin araştırma ve teknik raporlar
+│   ├── 📄 zafiyet-analizi.md       # Zafiyet analizi ve CVSS skorlaması
+│   ├── 📄 mimari-analiz.md         # HyperOS AVCodec mimari şeması
+│   └── 📄 cozum-onerileri.md       # Çözüm önerileri ve C++ yamaları
 │
 ├── 📁 poc_python/                  # Python analiz araçları
 │   ├── 📄 exploit.py               # CVE-2025-2844 Directory Traversal (Referans PoC)
@@ -237,10 +239,10 @@ python exploit.py -u http://hedef:5000 -f etc/shadow
 
 | Doküman | İçerik |
 | --- | --- |
-| 📊 [Zafiyet Analizi](https://www.google.com/search?q=docs/zafiyet-analizi.md) | CVE-2025-21082 teknik analizi, CVSS skorlaması, saldırı senaryoları, HyperOS vs AOSP karşılaştırması |
-| 🏗️ [Mimari Şeması](https://www.google.com/search?q=docs/mimari-analiz.md) | AVCodec async pipeline, bileşen diyagramları, race condition akış şeması |
-| 🛡️ [Çözüm Önerileri](https://www.google.com/search?q=docs/cozum-onerileri.md) | Zafiyetli/yamalı C++ kod örnekleri, RAII pattern, MTE, CFI, ASan entegrasyonu |
-| 📋 [Süreç Takip Belgeleri](https://www.google.com/search?q=docs/README.md) | `plan.md`, `SORULAR.md` ve `simple.md` gibi geliştirme aşaması notlarının indeksi |
+| 📊 [Zafiyet Analizi](research_results/zafiyet-analizi.md) | CVE-2025-21082 teknik analizi, CVSS skorlaması, saldırı senaryoları, HyperOS vs AOSP karşılaştırması |
+| 🏗️ [Mimari Şeması](research_results/mimari-analiz.md) | AVCodec async pipeline, bileşen diyagramları, race condition akış şeması |
+| 🛡️ [Çözüm Önerileri](research_results/cozum-onerileri.md) | Zafiyetli/yamalı C++ kod örnekleri, RAII pattern, MTE, CFI, ASan entegrasyonu |
+| 📋 [Süreç Takip Belgeleri](docs/README.md) | `plan.md`, `SORULAR.md` ve `simple.md` gibi geliştirme aşaması notlarının indeksi |
 
 ---
 
