@@ -43,10 +43,17 @@ HyperOS-Directory-Traversal-Analysis/
 │
 ├── 📁 .github/                     # GitHub topluluk ve CI/CD iş akışları
 │   ├── 📁 ISSUE_TEMPLATE/          # Hata ve özellik talep şablonları
-│   │   ├── 📄 hata-raporu.md
-│   │   └── 📄 ozellik-istegi.md
+│   │   ├── 📄 config.yml           # Issue şablon yapılandırması ve bağlantılar
+│   │   ├── 📄 hata-raporu.yml      # Hata raporu formu (YAML Forms)
+│   │   └── 📄 ozellik-istegi.yml   # Özellik isteği formu (YAML Forms)
 │   ├── 📁 workflows/
-│   │   └── 📄 rust.yml             # Otomatik test ve derleme boru hattı (CI)
+│   │   ├── 📄 rust.yml             # Rust CI — Derleme, test ve lint pipeline
+│   │   ├── 📄 pages.yml            # GitHub Pages otomatik yayınlama
+│   │   ├── 📄 security.yml         # Güvenlik taraması (cargo-audit, CodeQL)
+│   │   └── 📄 docs.yml             # Dokümantasyon lint ve bağlantı kontrolü
+│   ├── 📄 dependabot.yml           # Otomatik bağımlılık güncelleme
+│   ├── 📄 FUNDING.yml              # GitHub Sponsors yapılandırması
+│   ├── 📄 mlc_config.json          # Markdown link checker ayarları
 │   ├── 📄 PULL_REQUEST_TEMPLATE.md
 │   └── 📄 SECURITY.md              # Güvenlik politikası
 │
