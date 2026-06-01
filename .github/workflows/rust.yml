@@ -23,7 +23,22 @@ jobs:
         cd poc_rust
         cargo check --verbose
 
+    - name: Build Release Binary
+      run: |
+        cd poc_rust
+        cargo build --release --verbose
+
     - name: Run PoC Tests
       run: |
         cd poc_rust
         cargo test --verbose
+
+    - name: Run Vulnerable Scenario (Smoke Test)
+      run: |
+        cd poc_rust
+        ./target/release/cve_2025_21082_uaf_poc --mode vulnerable
+
+    - name: Run Patched Scenario (Smoke Test)
+      run: |
+        cd poc_rust
+        ./target/release/cve_2025_21082_uaf_poc --mode patched
