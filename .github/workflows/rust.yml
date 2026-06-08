@@ -87,7 +87,7 @@ jobs:
 
       - name: 📊 Upload Binary Artifact
         if: matrix.rust == 'stable'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cve_2025_21082_uaf_poc-linux
           path: poc_rust/target/release/cve_2025_21082_uaf_poc
