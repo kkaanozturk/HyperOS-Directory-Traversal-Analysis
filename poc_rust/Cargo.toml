@@ -8,4 +8,4 @@ description = "CVE-2025-21082 UAF simülasyonu"
 [dependencies]
 colored = "2.0"
 clap = { version = "4.0", features = ["derive"] }
-rand = "0.8"
+rand = "0.10"
